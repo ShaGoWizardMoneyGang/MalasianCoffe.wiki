@@ -1,4 +1,5 @@
 # Nombre de las colas
+Todas las colas del sistema son conocidas
 
 ## Salida
 - salida-1
